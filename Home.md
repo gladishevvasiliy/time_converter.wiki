@@ -8,7 +8,7 @@ There is algorithm on Russian:
 1. Создадим переменную num, значение которой будет задаваться пользователем (исходное число секунд), переменную hour, min, sec – часы, минуты, секунды соответственно.
 2. Вызовем в функцию void convertToHourMinSecond, передадим в нее значения num и взятие адресов hour, min, sec.
 3. В функции void convertToHourMinSecond:
-  a.Присвоим по указателю *hour = num div 3600;
-  b.Присвоим по указателю *min = (num - (3600 *  *hour)) mod 60;
-  c.Присвоим по указателю *sec = num - 3600 *  *hour - 60 *  *min;
+  a. Присвоим по указателю *hour = num div 3600;
+  b. Присвоим по указателю *min = (num - (3600 *  *hour)) mod 60;
+  c. Присвоим по указателю *sec = num - 3600 *  *hour - 60 *  *min;
 4. Сделаем вывод hour, min, sec.
