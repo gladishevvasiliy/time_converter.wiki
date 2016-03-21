@@ -1,4 +1,4 @@
-There is algorithm on Russian: 
+There is description and algorithm on Russian: 
 
 ## Задание 4:
 Записать алгоритм, который переводит время из секунд в часы, минуты и секунды. Например: 4506 секунд – это 1 час 15 мин 6 секунд. 
