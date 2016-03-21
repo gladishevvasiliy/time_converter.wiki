@@ -9,6 +9,6 @@ There is description and algorithm on Russian:
 2. Вызовем в функцию void convertToHourMinSecond, передадим в нее значения num и взятие адресов hour, min, sec.
 3. В функции void convertToHourMinSecond:
   * Присвоим по указателю *hour = num div 3600;
-  * Присвоим по указателю *min = (num - (3600 *  *hour)) mod 60;
+  * Присвоим по указателю *min = (num - (3600 *  *hour)) div 60;
   * Присвоим по указателю *sec = num - 3600 *  *hour - 60 *  *min;
 4. Сделаем вывод hour, min, sec.
